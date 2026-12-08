@@ -606,7 +606,7 @@ npm run typecheck
 npm run build
 ```
 
-开发入口为 `http://localhost:9000/editor-demo`。完整开发环境和发布说明见 [本地开发文档](./docs/development.md)。
+开发入口为 `http://localhost:9000/editor`。完整开发环境和发布说明见 [本地开发文档](./docs/development.md)。
 
 ## 许可证
 
