@@ -610,4 +610,4 @@ npm run build
 
 ## 许可证
 
-项目采用 [MIT License](./LICENSE)。
+项目采用 [Apache-2.0](./LICENSE)。
